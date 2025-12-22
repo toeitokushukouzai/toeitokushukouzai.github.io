@@ -9,7 +9,7 @@ const App = ({ Component, pageProps }: AppProps) => {
   return (
     <>
       <Head>
-        <title>東栄特殊鋼材株式会社</title>
+        <title>鋼材卸売/切断販売|東栄特殊鋼材株式会社</title>
       </Head>
       <GoogleAnalytics />
       <Header />

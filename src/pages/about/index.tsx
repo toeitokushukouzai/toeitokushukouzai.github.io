@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Head from "next/head";
 import { Header } from "../../components/Header";
 import aboutImage from "../../../public/about01.jpg";
 import aboutImage2 from "../../../public/about02.jpg";
@@ -6,6 +7,9 @@ import aboutImage2 from "../../../public/about02.jpg";
 export default function About() {
   return (
     <>
+      <Head>
+        <title>会社概要|東栄特殊鋼材株式会社</title>
+      </Head>
       <div className="container p-3">
         <div className="bg-my-subbrand px-3 p-1 scroll-py-1 font-bold text-2xl">
           ご挨拶
