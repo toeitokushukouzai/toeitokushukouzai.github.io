@@ -1,34 +1,110 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# www.toeitokushukouzai.com
 
-## Getting Started
+東栄特殊鋼材株式会社のウェブサイトです。[Next.js](https://nextjs.org/) で構築されています。
 
-First, run the development server:
+## 技術スタック
+
+- **フレームワーク**: Next.js 13.4.5
+- **言語**: TypeScript
+- **スタイリング**: Tailwind CSS
+- **パッケージマネージャー**: Yarn
+
+## 初期設定
+
+### 必要な環境
+
+- Node.js 18.x 以上
+- Yarn
+
+### インストール手順
+
+1. リポジトリをクローンします：
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
+git clone git@github.com:toeitokushukouzai/toeitokushukouzai.github.io.git
+cd www.toeitokushukouzai.com
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. 依存パッケージをインストールします：
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+yarn install
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## デバッグ（開発サーバーの起動）
 
-## Learn More
+開発サーバーを起動するには、以下のコマンドを実行します：
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+yarn dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+ブラウザで [http://localhost:3000](http://localhost:3000) を開くと、サイトが表示されます。
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+ファイルを編集すると、ページは自動的に更新されます。
 
-## Deploy on Vercel
+### その他のコマンド
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| コマンド             | 説明                       |
+| -------------------- | -------------------------- |
+| `yarn dev`           | 開発サーバーを起動         |
+| `yarn build`         | 本番用ビルドを作成         |
+| `yarn start`         | 本番サーバーを起動         |
+| `yarn lint`          | ESLint でコードをチェック  |
+| `yarn sitemap`       | サイトマップを生成         |
+| `yarn build:sitemap` | サイトマップ生成後にビルド |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+## デプロイ
+
+本プロジェクトは **GitHub Actions** を使用して自動デプロイを行っています。
+
+### デプロイの流れ
+
+1. **ブランチを作成**: `main` ブランチから新しいブランチを作成して作業します
+
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+
+2. **変更をコミット**: 変更内容をコミットします
+
+   ```bash
+   git add .
+   git commit -m "変更内容の説明"
+   ```
+
+3. **GitHub にプッシュ**: 変更をリモートリポジトリにプッシュします
+
+   ```bash
+   git push origin feature/your-feature-name
+   ```
+
+4. **Pull Request を作成**: GitHub 上で Pull Request（PR）を作成します
+
+5. **レビュー＆マージ**: PR がレビューされ、`main` ブランチにマージされると、GitHub Actions が自動的にデプロイを実行します
+
+### 注意事項
+
+- `main` ブランチへの直接プッシュは避けてください
+- デプロイ前に `yarn build` でビルドエラーがないことを確認してください
+- PR を作成する前に `yarn lint` でコードをチェックしてください
+
+## プロジェクト構成
+
+```
+src/
+├── app/           # アプリケーション設定（レイアウト、グローバルCSS）
+├── components/    # 再利用可能なコンポーネント
+├── data/          # データファイル（製品情報など）
+└── pages/         # ページコンポーネント
+    ├── about/     # 会社概要
+    ├── access/    # アクセス
+    ├── contact/   # お問い合わせ
+    └── product/   # 製品情報
+```
+
+## 参考リンク
+
+- [Next.js ドキュメント](https://nextjs.org/docs) - Next.js の機能や API について
+- [Next.js チュートリアル](https://nextjs.org/learn) - インタラクティブな Next.js チュートリアル
+- [Tailwind CSS ドキュメント](https://tailwindcss.com/docs) - Tailwind CSS の使い方
