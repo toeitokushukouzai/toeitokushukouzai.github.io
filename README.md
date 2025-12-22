@@ -21,7 +21,7 @@
 1. リポジトリをクローンします：
 
 ```bash
-git clone https://github.com/your-org/www.toeitokushukouzai.com.git
+git clone git@github.com:toeitokushukouzai/toeitokushukouzai.github.io.git
 cd www.toeitokushukouzai.com
 ```
 
