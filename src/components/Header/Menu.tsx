@@ -1,7 +1,7 @@
-import { FC } from "react";
-import { MenuItem } from "../Header";
-import { useRouter } from "next/router";
 import Link from "next/link";
+import { useRouter } from "next/router";
+import type { FC } from "react";
+import type { MenuItem } from "../Header";
 
 export const Menu: FC<{ menuItems: MenuItem[] }> = ({ menuItems }) => {
   const router = useRouter();
@@ -13,7 +13,7 @@ export const Menu: FC<{ menuItems: MenuItem[] }> = ({ menuItems }) => {
 
   const ListItems = menuItems.map((item) => {
     return (
-      <li className="mr-2" key={"MI-" + item.id}>
+      <li className="mr-2" key={`MI-${item.id}`}>
         <Link
           href={item.path}
           className={

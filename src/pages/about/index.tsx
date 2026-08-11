@@ -1,6 +1,5 @@
-import Image from "next/image";
 import Head from "next/head";
-import { Header } from "../../components/Header";
+import Image from "next/image";
 import aboutImage from "../../../public/about01.jpg";
 import aboutImage2 from "../../../public/about02.jpg";
 

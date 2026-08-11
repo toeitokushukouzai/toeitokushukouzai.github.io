@@ -1,8 +1,6 @@
-import Image from "next/image";
 import Head from "next/head";
-import { Header } from "../../components/Header";
+import Image from "next/image";
 import accessImage from "../../../public/access01.jpg";
-import { PRODUCTS } from "@/data/product";
 
 export default function Access() {
   return (
@@ -16,6 +14,7 @@ export default function Access() {
         </div>
         <div className="m-2">
           <iframe
+            title="会社所在地の地図"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.9239851196494!2d139.8804782943925!3d35.70348816401153!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018864f08e2168b%3A0xe9c0edb8a445deb3!2z5p2x5qCE54m55q6K6Yu85p2Q77yI5qCq77yJ!5e0!3m2!1sja!2sjp!4v1534131934013"
             width="641"
             height="350"

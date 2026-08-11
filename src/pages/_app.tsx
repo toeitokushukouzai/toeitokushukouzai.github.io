@@ -1,9 +1,9 @@
-import { AppProps } from "next/app";
+import type { AppProps } from "next/app";
 import "../app/globals.css";
 import Head from "next/head";
 import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
 import GoogleAnalytics from "@/components/Head/GoogleAnalytics";
+import { Header } from "@/components/Header";
 
 const App = ({ Component, pageProps }: AppProps) => {
   return (

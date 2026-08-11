@@ -1,19 +1,16 @@
-import Image from "next/image";
 import Head from "next/head";
-import { Header } from "../../components/Header";
-import topImage from "../../public/top.jpg";
-import { PRODUCTS } from "@/data/product";
 import Link from "next/link";
+import { PRODUCTS } from "@/data/product";
 
 export default function Product() {
-  const trs = PRODUCTS.map((product, index) => {
+  const trs = PRODUCTS.map((product) => {
     return (
-      <tr key={index}>
+      <tr key={product[0]}>
         <td className="border">{product[0]}</td>
         <td className="border">
           {product[1].split("\n").map((line, index, array) => {
             return index === array.length - 1 ? (
-              <>{line}</>
+              line
             ) : (
               <>
                 {line}

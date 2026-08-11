@@ -1,5 +1,5 @@
-const fs = require("fs");
-const path = require("path");
+const fs = require("node:fs");
+const path = require("node:path");
 
 const SITE_URL = "https://www.toeitokushukouzai.com";
 
@@ -47,7 +47,7 @@ ${pages
     <lastmod>${today}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>${page === "/" ? "1.0" : "0.8"}</priority>
-  </url>`
+  </url>`,
   )
   .join("\n")}
 </urlset>`;
@@ -56,7 +56,9 @@ ${pages
   fs.writeFileSync(outputPath, sitemap, "utf-8");
   console.log(`✅ Sitemap generated: ${outputPath}`);
   console.log(`📄 Pages included: ${pages.length}`);
-  pages.forEach((page) => console.log(`   - ${SITE_URL}${page}`));
+  pages.forEach((page) => {
+    console.log(`   - ${SITE_URL}${page}`);
+  });
 }
 
 generateSitemap();
