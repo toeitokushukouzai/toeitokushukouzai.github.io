@@ -67,7 +67,7 @@ export default function About() {
           <Image
             src={aboutImage}
             alt="社屋"
-            className="h-120 w-full rounded-2xl object-cover shadow-steel-md"
+            className="w-full rounded-2xl object-cover shadow-steel-md"
           />
         </div>
       </section>
@@ -90,7 +90,7 @@ export default function About() {
         <Image
           src={aboutImage2}
           alt="工場"
-          className="mt-10 h-95 w-full rounded-2xl object-cover"
+          className="mt-10 w-1/3 rounded-2xl object-cover"
         />
       </section>
     </>

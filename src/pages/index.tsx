@@ -69,6 +69,11 @@ export default function Home() {
             <p className="mt-3 text-sm text-steel-neutral-800">
               機械工業用刃物などに使用される薄板を常に在庫しております。切断販売もおこなっております。
             </p>
+            <p>
+              <Link href="/product" className="text-steel-accent-700 underline">
+                👉 取り扱い製品一覧はこちら
+              </Link>
+            </p>
           </div>
           <div className="flex flex-wrap content-center gap-3">
             {STOCK_GRADES.map((g) => (
