@@ -1,7 +1,22 @@
 import Head from "next/head";
 import Image from "next/image";
+import { JsonLd } from "@/components/JsonLd";
+import { buildBreadcrumbSchema, SITE_URL } from "@/lib/schema";
 import aboutImage from "../../../public/about01.jpg";
 import aboutImage2 from "../../../public/about02.jpg";
+
+const aboutPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  name: "会社概要",
+  url: `${SITE_URL}/about`,
+  about: { "@id": `${SITE_URL}/#organization` },
+};
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: "ホーム", path: "/" },
+  { name: "会社概要", path: "/about" },
+]);
 
 const COMPANY_INFO = [
   { k: "社名", v: "東栄特殊鋼材株式会社" },
@@ -26,6 +41,8 @@ export default function About() {
     <>
       <Head>
         <title>会社概要|東栄特殊鋼材株式会社</title>
+        <JsonLd data={aboutPageSchema} />
+        <JsonLd data={breadcrumbSchema} />
       </Head>
       <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-8">
         <div className="text-xs tracking-widest text-steel-accent-700">

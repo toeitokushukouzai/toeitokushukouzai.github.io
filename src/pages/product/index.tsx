@@ -1,7 +1,14 @@
 import Head from "next/head";
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { JsonLd } from "@/components/JsonLd";
 import { PRODUCT_GROUPS, PRODUCTS } from "@/data/product";
+import { buildBreadcrumbSchema, productCollectionSchema } from "@/lib/schema";
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: "ホーム", path: "/" },
+  { name: "取り扱い製品", path: "/product" },
+]);
 
 export default function Product() {
   const [query, setQuery] = useState("");
@@ -21,6 +28,8 @@ export default function Product() {
     <>
       <Head>
         <title>取り扱い製品|東栄特殊鋼材株式会社</title>
+        <JsonLd data={productCollectionSchema} />
+        <JsonLd data={breadcrumbSchema} />
       </Head>
       <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-8">
         <div className="text-xs tracking-widest text-steel-accent-700">
