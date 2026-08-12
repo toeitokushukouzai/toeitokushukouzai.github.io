@@ -1,6 +1,7 @@
 const GoogleAnalytics = () => {
   return (
     <div
+      // biome-ignore lint/security/noDangerouslySetInnerHtml: gtag.jsの埋め込みタグを挿入するため
       dangerouslySetInnerHTML={{
         __html: `
   <!-- Google tag (gtag.js) -->

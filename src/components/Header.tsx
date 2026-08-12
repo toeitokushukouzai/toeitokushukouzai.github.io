@@ -16,27 +16,26 @@ export const Header = () => {
   ];
 
   return (
-    <header className="bg-my-bg">
-      <div className="flex flex-row">
-        <div className="basis-3/5">
-          <h1 className="text-xl p-2 sm:text-3xl font-bold text-my-blue">
+    <header className="sticky top-0 z-20 border-b border-steel-divider bg-steel-bg/95 backdrop-blur">
+      <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-7 px-4 py-3 sm:px-8">
+        <div className="mr-auto flex flex-col gap-0.5">
+          <div className="font-heading text-lg tracking-wide sm:text-xl">
             東栄特殊鋼材株式会社
-          </h1>
+          </div>
+          <div className="text-[11px] tracking-widest text-steel-accent2-700 sm:text-xs">
+            ハガネ屋として半世紀 ／ 創業 昭和35年
+          </div>
         </div>
-        <div className="basis-2/5 text-right pt-1 pr-3">
-          TEL：<a href="tel:03-3654-2381">03-3654-2381</a>
-          <br /> FAX：03-3674-5261
-        </div>
-      </div>
-      <div className="flex flex-row">
-        <div className="basis-1/3">
-          <h5 className="text-lg pl-4 sm:text-xl italic text-my-brand">
-            ハガネ屋として半世紀
-          </h5>
-        </div>
-        <div className="basis-2/3">
-          <Menu menuItems={menuItems} />
-        </div>
+        <Menu menuItems={menuItems} />
+        <a
+          href="tel:03-3654-2381"
+          className="flex flex-col items-start rounded-full bg-steel-accent px-5 py-2 text-white shadow-steel-sm transition-colors hover:bg-steel-accent-600"
+        >
+          <span className="text-[10px] tracking-widest opacity-85">TEL</span>
+          <span className="text-base font-bold leading-tight sm:text-lg">
+            03-3654-2381
+          </span>
+        </a>
       </div>
     </header>
   );

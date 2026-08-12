@@ -1,19 +1,19 @@
-import { FC } from "react";
-import { MenuItem } from "../Header";
-import { useRouter } from "next/router";
 import Link from "next/link";
+import { useRouter } from "next/router";
+import type { FC } from "react";
+import type { MenuItem } from "../Header";
 
 export const Menu: FC<{ menuItems: MenuItem[] }> = ({ menuItems }) => {
   const router = useRouter();
 
   const activeTabClass =
-    "inline-block p-4 text-black bg-my-subbrand rounded-t-lg active";
+    "rounded-full px-4 py-2 text-sm font-bold bg-steel-accent-200 text-steel-accent-800";
   const nonActiveTabClass =
-    "inline-block p-4 rounded-t-lg hover:text-my-text hover:bg-my-subaccent";
+    "rounded-full px-4 py-2 text-sm font-medium text-steel-neutral-800 hover:bg-steel-accent-200";
 
   const ListItems = menuItems.map((item) => {
     return (
-      <li className="mr-2" key={"MI-" + item.id}>
+      <li key={`MI-${item.id}`}>
         <Link
           href={item.path}
           className={
@@ -26,9 +26,5 @@ export const Menu: FC<{ menuItems: MenuItem[] }> = ({ menuItems }) => {
     );
   });
 
-  return (
-    <ul className="flex flex-wrap text-sm font-medium text-center text-gray-500 border-b border-gray-200 dark:border-gray-700 dark:text-gray-400">
-      {ListItems}
-    </ul>
-  );
+  return <ul className="flex flex-wrap gap-1.5">{ListItems}</ul>;
 };
