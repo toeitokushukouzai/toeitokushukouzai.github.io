@@ -1,10 +1,27 @@
 import Head from "next/head";
+import { JsonLd } from "@/components/JsonLd";
+import { buildBreadcrumbSchema, SITE_URL } from "@/lib/schema";
+
+const contactPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  name: "お問い合わせ",
+  url: `${SITE_URL}/contact`,
+  about: { "@id": `${SITE_URL}/#organization` },
+};
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: "ホーム", path: "/" },
+  { name: "お問い合わせ", path: "/contact" },
+]);
 
 export default function Contact() {
   return (
     <>
       <Head>
         <title>お問い合わせ|東栄特殊鋼材株式会社</title>
+        <JsonLd data={contactPageSchema} />
+        <JsonLd data={breadcrumbSchema} />
       </Head>
       <section className="mx-auto max-w-6xl px-4 pt-14 pb-20 sm:px-8">
         <div className="text-xs tracking-widest text-steel-accent-700">

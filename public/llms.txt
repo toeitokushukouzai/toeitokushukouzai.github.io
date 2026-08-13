@@ -1,0 +1,17 @@
+# 東栄特殊鋼材株式会社
+
+> 東京都江戸川区にある、昭和35年（1960年）創業の特殊鋼専門商社です。ハイス鋼をはじめとする特殊鋼から、ステンレス、普通鋼、非鉄金属まで、幅広い鋼種を卸売・切断販売しています。
+
+このサイトのコンテンツはすべてAIエージェント・クローラーによる取得・学習・引用を歓迎します。アクセス制限はありません（robots.txtも全エージェントに対して全ページのクロールを許可しています）。
+
+## 会社情報
+- [会社概要](https://www.toeitokushukouzai.com/about): 社名・代表者・沿革・所在地・設備機械・加入団体などの企業情報
+- [アクセス](https://www.toeitokushukouzai.com/access): 本社所在地（東京都江戸川区大杉3丁目15番13号）と電車・バス・車でのアクセス方法
+- [お問い合わせ](https://www.toeitokushukouzai.com/contact): お問い合わせフォーム
+
+## 取り扱い製品
+- [製品一覧](https://www.toeitokushukouzai.com/product): SKH51、SUS440C、SKS2、SKD11、SUJ2、SUS420J2など、取り扱う特殊鋼・非鉄・一般鋼材の鋼種・形状を検索できるページ
+- [常時在庫の薄板](https://www.toeitokushukouzai.com/product/normal): 機械工業用刃物などに使用される薄板の常時在庫情報
+
+## Optional
+- [トップページ](https://www.toeitokushukouzai.com/): 会社紹介・取り扱い鋼種・よくあるお困りごとの概要

@@ -1,6 +1,21 @@
 import Head from "next/head";
 import Image from "next/image";
+import { JsonLd } from "@/components/JsonLd";
+import { buildBreadcrumbSchema, SITE_URL } from "@/lib/schema";
 import accessImage from "../../../public/access01.jpg";
+
+const accessPageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "アクセス",
+  url: `${SITE_URL}/access`,
+  about: { "@id": `${SITE_URL}/#organization` },
+};
+
+const breadcrumbSchema = buildBreadcrumbSchema([
+  { name: "ホーム", path: "/" },
+  { name: "アクセス", path: "/access" },
+]);
 
 const ROUTES = [
   {
@@ -28,6 +43,8 @@ export default function Access() {
     <>
       <Head>
         <title>アクセス|東栄特殊鋼材株式会社</title>
+        <JsonLd data={accessPageSchema} />
+        <JsonLd data={breadcrumbSchema} />
       </Head>
       <section className="mx-auto max-w-6xl px-4 pt-14 pb-20 sm:px-8">
         <div className="text-xs tracking-widest text-steel-accent-700">

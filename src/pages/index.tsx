@@ -1,6 +1,18 @@
+import Head from "next/head";
 import Image from "next/image";
 import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
+import { SITE_URL } from "@/lib/schema";
 import topImage from "../../public/top.jpg";
+
+const homePageSchema = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "ホーム",
+  url: SITE_URL,
+  isPartOf: { "@id": `${SITE_URL}/#website` },
+  about: { "@id": `${SITE_URL}/#organization` },
+};
 
 const STOCK_GRADES = ["SKH51", "SUS440C", "SKS2", "SKD11", "SUJ2", "SUS420J2"];
 
@@ -19,6 +31,9 @@ const TROUBLES = [
 export default function Home() {
   return (
     <>
+      <Head>
+        <JsonLd data={homePageSchema} />
+      </Head>
       <section className="mx-auto grid max-w-6xl items-center gap-14 px-4 pt-16 sm:grid-cols-2 sm:px-8 sm:pt-20">
         <div className="flex flex-col gap-6">
           <span className="self-start rounded-full bg-steel-accent2-200 px-4 py-1.5 text-sm text-steel-accent2-800">
